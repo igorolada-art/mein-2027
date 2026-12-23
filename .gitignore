@@ -1,0 +1,16 @@
+# Persönliche Daten – niemals ins Repo
+interview.md
+plan.json
+screenshots/
+*.backup.json
+mein2027-sicherung-*.json
+*.jpg
+*.jpeg
+*.heic
+.claude/settings.local.json
+
+# Build & Abhängigkeiten
+node_modules/
+dist/
+*.local
+.DS_Store
